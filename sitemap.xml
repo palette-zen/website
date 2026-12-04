@@ -285,4 +285,16 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.palette-zen.com/de/gutes-tun/krebs-unterstuetzung-malbuch/" />
     <lastmod>2026-12-04</lastmod>
   </url>
+  <url>
+    <loc>https://www.palette-zen.com/en/books/cute-little-fucks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.palette-zen.com/en/books/cute-little-fucks/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.palette-zen.com/de/buecher/cute-little-fucks/" />
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.palette-zen.com/de/buecher/cute-little-fucks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.palette-zen.com/en/books/cute-little-fucks/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.palette-zen.com/de/buecher/cute-little-fucks/" />
+    <lastmod>2026-12-04</lastmod>
+  </url>
 </urlset>

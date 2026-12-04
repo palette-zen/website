@@ -1,0 +1,28 @@
+# Palette Zen
+
+> Palette Zen is an independent colouring-book project combining humour, language and creative downtime. The site has separate English and German versions.
+
+## Canonical language hubs
+- English: https://www.palette-zen.com/en/
+- Deutsch: https://www.palette-zen.com/de/
+- Books (EN): https://www.palette-zen.com/en/books/
+- Bücher (DE): https://www.palette-zen.com/de/buecher/
+- Giving Back (EN): https://www.palette-zen.com/en/giving-back/
+- Gutes tun (DE): https://www.palette-zen.com/de/gutes-tun/
+
+## Published books
+- Color Me Crude: https://www.palette-zen.com/en/books/color-me-crude/
+- Color Me Cruder: https://www.palette-zen.com/en/books/color-me-cruder/
+- Scheiß drauf und mal schön: https://www.palette-zen.com/en/books/scheiss-drauf-und-mal-schoen/
+- Wyld am Malen: https://www.palette-zen.com/en/books/wyld-am-malen/
+- Merry Crisis & a Crappy New Fear: https://www.palette-zen.com/en/books/merry-crisis/
+- Weihnachten kann mich mal!: https://www.palette-zen.com/en/books/weihnachten-kann-mich-mal/
+- Easter Can Kiss My Eggs: https://www.palette-zen.com/en/books/easter-can-kiss-my-eggs/
+- Frohe Oster-Rebellion: https://www.palette-zen.com/en/books/frohe-oster-rebellion/
+- ABC Animal Adventure: https://www.palette-zen.com/en/books/abc-animal-adventure/
+
+## Notes
+- Most Palette Zen books are adult colouring books and may contain explicit language.
+- ABC Animal Adventure is the family-friendly exception.
+- Planned and charitable projects are explicitly labelled as unpublished until details are confirmed.
+- Amazon controls current availability and purchasing details.

@@ -1,0 +1,11 @@
+# Existing Palette Zen URLs preserved
+/about.html /en/about/ 301
+/impressum.html /de/impressum/ 301
+/datenschutz.html /de/datenschutz/ 301
+/books /en/books/ 301
+/books/ /en/books/ 301
+/books/color-me-crude.html /en/books/color-me-crude/ 301
+
+# Convenience
+/en /en/ 301
+/de /de/ 301
